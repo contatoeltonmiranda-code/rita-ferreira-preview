@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Previa interna (index.html tem noindex). Ao publicar: Sitemap: https://<dominio>/sitemap.xml
+Sitemap: https://contatoeltonmiranda-code.github.io/rita-ferreira-preview/sitemap.xml

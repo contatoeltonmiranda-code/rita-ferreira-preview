@@ -1,0 +1,6 @@
+.claude/
+_brain/
+qa/
+*.log
+Thumbs.db
+.DS_Store
