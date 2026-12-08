@@ -22,7 +22,7 @@
 <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/libre-caslon-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/rita-900.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="assets/style.css?v=20261207b">
+<link rel="stylesheet" href="assets/style.css?v=20261208v3">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
@@ -81,6 +81,10 @@
   <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
   <symbol id="i-telemovel" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></symbol>
   <symbol id="i-crescer" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-aovivo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></symbol>
+  <symbol id="i-grupo" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
 </svg>
 
 <a class="pular" href="#conteudo">Saltar para o conteúdo</a>
@@ -131,12 +135,12 @@
 
 <div class="fitas fitas--emenda" aria-hidden="true">
   <div class="fita fita--tras"><div class="fita__trilho">
-    <span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i>
-    <span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i>
+    <div class="fita__grupo"><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i></div>
+    <div class="fita__grupo"><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i><span>Método MVP</span><i></i><span>Mentoria em grupo</span><i></i></div>
   </div></div>
   <div class="fita fita--frente"><div class="fita__trilho">
-    <span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i>
-    <span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i>
+    <div class="fita__grupo"><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i></div>
+    <div class="fita__grupo"><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i><span>Mentalidade</span><i></i><span>Posicionamento</span><i></i><span>Vendas</span><i></i></div>
   </div></div>
 </div>
 
@@ -157,8 +161,19 @@
       <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-gema"/></svg></span><p>Sentes que o teu conhecimento vale muito, mas não se transforma em vendas.</p></li>
     </ul>
   </div>
-  <div class="wrap">
-    <p class="dor__fecho rv">Não é falta de capacidade.<br><span>E, provavelmente, também não é falta de estratégia.</span></p>
+  <div class="decl anda">
+    <div class="decl__tags" aria-hidden="true">
+      <div class="decl__linha"><ul><li>Medo de aparecer</li><li>Julgamento</li><li>Comunicação</li><li>Autoridade</li><li>Vendas</li><li>Posicionamento</li><li>Confiança</li><li>Medo de gravar</li></ul></div>
+      <div class="decl__linha decl__linha--r"><ul><li>Posicionamento</li><li>Confiança</li><li>Identidade</li><li>Medo de aparecer</li><li>Propósito</li><li>Comunicação</li><li>Bloqueios</li><li>Vendas</li></ul></div>
+      <div class="decl__linha"><ul><li>Autoridade</li><li>Medo de gravar</li><li>Mentalidade</li><li>Julgamento</li><li>Neurocomunicação</li><li>Estratégia</li><li>Ligação</li><li>Confiança</li></ul></div>
+      <div class="decl__linha decl__linha--r"><ul><li>Vendas</li><li>Bloqueios</li><li>Comunicação</li><li>Identidade</li><li>Autoridade</li><li>Medo de aparecer</li><li>Posicionamento</li><li>Propósito</li></ul></div>
+      <div class="decl__linha"><ul><li>Julgamento</li><li>Estratégia</li><li>Confiança</li><li>Vendas</li><li>Medo de gravar</li><li>Mentalidade</li><li>Comunicação</li><li>Ligação</li></ul></div>
+      <div class="decl__linha decl__linha--r"><ul><li>Identidade</li><li>Posicionamento</li><li>Autoridade</li><li>Bloqueios</li><li>Julgamento</li><li>Propósito</li><li>Neurocomunicação</li><li>Medo de aparecer</li></ul></div>
+    </div>
+    <div class="decl__card rv">
+      <p class="decl__txt">Não é falta de capacidade.<br><span>E, provavelmente, também não é falta de estratégia.</span></p>
+    </div>
+    <span class="decl__rato" aria-hidden="true"><i></i></span>
   </div>
 </section>
 
@@ -195,6 +210,19 @@
       <h2 id="t-metodo" class="titulo rv">O Método MVP: <em>Mentalidade, Posicionamento, Vendas.</em></h2>
       <p class="corpo corpo--centro rv">Primeiro trabalhas quem és. Depois aprendes a comunicar isso. Só então vendes, com a tua identidade.</p>
     </div>
+    <div class="nucleo">
+      <svg class="nucleo__linhas" aria-hidden="true" focusable="false"></svg>
+      <div class="nucleo__centro rv" aria-hidden="true">
+        <svg class="nucleo__arcos" viewBox="0 0 400 400" focusable="false">
+          <defs><linearGradient id="nucleo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4155"/><stop offset=".55" stop-color="#b10f1f"/><stop offset="1" stop-color="#ff4155" stop-opacity=".2"/></linearGradient></defs>
+          <circle cx="200" cy="200" r="196" fill="none" stroke="rgba(245,244,242,.12)" stroke-width="1"/>
+          <circle cx="200" cy="200" r="160" fill="none" stroke="rgba(255,65,85,.22)" stroke-width="1"/>
+          <g class="nucleo__giro"><path d="M200 40a160 160 0 0 1 138.6 80" fill="none" stroke="url(#nucleo-g)" stroke-width="2" stroke-linecap="round"/><circle cx="338.6" cy="120" r="3.5" fill="#ff4155"/></g>
+          <path d="M200 76a124 124 0 0 1 124 124" fill="none" stroke="#ff4155" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+          <path d="M200 324a124 124 0 0 1-124-124" fill="none" stroke="rgba(245,244,242,.5)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="nucleo__disco"><img src="assets/img/inner-aura-branco-simbolo.png" width="255" height="256" alt="" loading="lazy"></span>
+      </div>
     <ol class="mvp">
       <li class="mvp__item rv">
         <span class="mvp__aba" aria-hidden="true"></span>
@@ -218,6 +246,7 @@
         <p>E há quem descubra pelo caminho que, afinal, gosta de vender.</p>
       </li>
     </ol>
+    </div>
     <p class="fecho rv">Primeiro, a transformação pessoal. <em>Depois, a profissional.</em></p>
   </div>
 </section>
@@ -226,14 +255,14 @@
 <section class="sec escuro-2 muda" aria-labelledby="t-muda">
   <div class="wrap">
     <h2 id="t-muda" class="titulo titulo--muda rv">O que podes descobrir dentro da mentoria</h2>
-    <ul class="bento">
-      <li class="card card--a rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-pessoa"/></svg></span><h3>A tua identidade, e a forma de comunicar a partir dela.</h3></li>
-      <li class="card card--b rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-bussola"/></svg></span><h3>O teu propósito.</h3></li>
-      <li class="card card--c rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-brilho"/></svg></span><h3>O teu lado espiritual.</h3></li>
-      <li class="card card--d rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-coracao"/></svg></span><h3>Que afinal gostas de vender.</h3></li>
-      <li class="card card--e rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-telemovel"/></svg></span><h3>Como começar a vender no digital, mesmo com poucos seguidores.</h3></li>
-      <li class="card card--f rv"><span class="card__aba" aria-hidden="true"></span><span class="ico ico--disco"><svg aria-hidden="true"><use href="#i-crescer"/></svg></span><h3>Como fazer o teu negócio crescer.</h3></li>
-    </ul>
+    <ol class="descobre">
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">1</span><h3>A tua identidade, e a forma de comunicar a partir dela.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-pessoa"/></svg></span></li>
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">2</span><h3>O teu propósito.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-bussola"/></svg></span></li>
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">3</span><h3>O teu lado espiritual.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-brilho"/></svg></span></li>
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">4</span><h3>Que afinal gostas de vender.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-coracao"/></svg></span></li>
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">5</span><h3>Como começar a vender no digital, mesmo com poucos seguidores.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-telemovel"/></svg></span></li>
+      <li class="desc rv"><span class="desc__n" aria-hidden="true">6</span><h3>Como fazer o teu negócio crescer.</h3><span class="ico desc__ico" aria-hidden="true"><svg><use href="#i-crescer"/></svg></span></li>
+    </ol>
     <div class="resultado rv">
       <p class="resultado__rot">E o resultado que mais se sente:</p>
       <p class="resultado__frase">Olhares para os teus vídeos e teres orgulho. <em>Gostares do teu conteúdo, porque és tu.</em></p>
@@ -251,37 +280,21 @@
 <section class="sec claro funciona" id="como-funciona" aria-labelledby="t-funciona">
   <div class="wrap">
     <h2 id="t-funciona" class="titulo rv">Como funciona <em>a mentoria</em></h2>
-    <div class="func__par">
-      <div class="func__item rv">
-        <span class="func__n">1</span>
-        <h3>Aulas ao vivo</h3>
-        <p>Numa semana, há aula com a Rita. <span class="ac">dia, hora (Portugal e Brasil) e plataforma. A foto do Drive mostra Google Meet</span></p>
+    <div class="mes-cx rv">
+      <div class="mes" role="img" aria-label="Um mês: semana 1 aula, semana 2 perguntas e respostas, semana 3 aula, semana 4 perguntas e respostas">
+        <div class="mes__sem mes__sem--aula"><span class="mes__pino"></span><small>Semana 1</small><b>Aula</b></div>
+        <div class="mes__sem"><span class="mes__pino"></span><small>Semana 2</small><b>Perguntas e respostas</b></div>
+        <div class="mes__sem mes__sem--aula"><span class="mes__pino"></span><small>Semana 3</small><b>Aula</b></div>
+        <div class="mes__sem"><span class="mes__pino"></span><small>Semana 4</small><b>Perguntas e respostas</b></div>
       </div>
-      <div class="func__item rv">
-        <span class="func__n">2</span>
-        <h3>Sessões de perguntas e respostas</h3>
-        <p>Na semana seguinte, o encontro é só para as tuas dúvidas. Trazes o que te travou e sais com direção.</p>
-      </div>
+      <p class="mes__total">= 4 encontros por mês, <em>sempre em grupo.</em></p>
     </div>
-    <div class="mes" role="img" aria-label="Um mês: semana 1 aula, semana 2 perguntas e respostas, semana 3 aula, semana 4 perguntas e respostas">
-      <div class="mes__sem mes__sem--aula"><span class="mes__pino"></span><small>Semana 1</small><b>Aula</b></div>
-      <div class="mes__sem"><span class="mes__pino"></span><small>Semana 2</small><b>Perguntas e respostas</b></div>
-      <div class="mes__sem mes__sem--aula"><span class="mes__pino"></span><small>Semana 3</small><b>Aula</b></div>
-      <div class="mes__sem"><span class="mes__pino"></span><small>Semana 4</small><b>Perguntas e respostas</b></div>
-    </div>
-    <p class="mes__total rv">= 4 encontros por mês, <em>sempre em grupo.</em></p>
-    <div class="func__par func__par--b">
-      <div class="func__item rv">
-        <span class="func__n">3</span>
-        <h3>2 eventos de networking por ano</h3>
-        <p>Para conheceres e criares ligações com outros empreendedores da comunidade. <span class="ac">online ou presencial? Onde?</span></p>
-      </div>
-      <div class="func__item rv">
-        <span class="func__n">4</span>
-        <h3>Comunidade</h3>
-        <p>Um grupo onde ninguém caminha sozinho. <span class="ac">o acesso é por grupo de WhatsApp? As aulas ficam gravadas?</span></p>
-      </div>
-    </div>
+    <ol class="passos passos--claro">
+      <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-aovivo"/></svg></span><b>01</b></span><h3>Aulas ao vivo</h3><p>Numa semana, há aula com a Rita. <span class="ac">dia, hora (Portugal e Brasil) e plataforma. A foto do Drive mostra Google Meet</span></p></li>
+      <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-duvida"/></svg></span><b>02</b></span><h3>Sessões de perguntas e respostas</h3><p>Na semana seguinte, o encontro é só para as tuas dúvidas. Trazes o que te travou e sais com direção.</p></li>
+      <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-grupo"/></svg></span><b>03</b></span><h3>2 eventos de networking por ano</h3><p>Para conheceres e criares ligações com outros empreendedores da comunidade. <span class="ac">online ou presencial? Onde?</span></p></li>
+      <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-coracao"/></svg></span><b>04</b></span><h3>Comunidade</h3><p>Um grupo onde ninguém caminha sozinho. <span class="ac">o acesso é por grupo de WhatsApp? As aulas ficam gravadas?</span></p></li>
+    </ol>
   </div>
 </section>
 
@@ -320,31 +333,41 @@
       </figure>
     </div>
 
-    <div class="bloco">
-      <div class="bloco__cab">
-        <h3 class="bloco__titulo rv">Depois do primeiro encontro</h3>
-        <div class="mural__ctrl">
-          <button type="button" class="mural__btn" data-dir="-1" aria-label="Mensagens anteriores"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
-          <button type="button" class="mural__btn" data-dir="1" aria-label="Mensagens seguintes"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
-        </div>
-      </div>
-      <ul class="mural" tabindex="0" aria-label="Prints de mensagens depois do primeiro encontro">
-        <li class="print" style="--r:-2.4deg"><button type="button" data-print="d14" data-legenda="Empreendedora digital"><img src="assets/img/depoimentos/d14-s.webp" width="520" height="863" loading="lazy" alt="Print de mensagem: O que eu mais gostei é mesmo a questão da sessão ao vivo e poder crescer também como pessoa. E trazeres a parte espiritual. Como empreendedora digital, amei a simplicidade das coisas."></button><p class="print__leg">Empreendedora digital</p></li>
-        <li class="print" style="--r:1.8deg;--y:28px"><button type="button" data-print="d11" data-legenda="Membro da comunidade"><img src="assets/img/depoimentos/d11-s.webp" width="520" height="273" loading="lazy" alt="Print de mensagem: Olá, Rita! Bom dia! Amei a aula de ontem, achei o ambiente super acolhedor e agradável, gostei da forma como cada um realmente busca uma melhoria ali."></button><p class="print__leg">Membro da comunidade</p></li>
-        <li class="print" style="--r:-1.2deg"><button type="button" data-print="d16" data-legenda="Membro da comunidade, sobre a primeira aula"><img src="assets/img/depoimentos/d16-s.webp" width="520" height="404" loading="lazy" alt="Print de mensagem: eu gostei muito, já teve um efeito em mim hoje. Já me levantei, tomei um pequeno almoço mais calmo, no meio do meu caos. Fui dar uma caminhada com os meninos."></button><p class="print__leg">Membro da comunidade, sobre a primeira aula</p></li>
-        <li class="print" style="--r:2.2deg;--y:20px"><button type="button" data-print="d13" data-legenda="Membro da comunidade"><img src="assets/img/depoimentos/d13-s.webp" width="520" height="800" loading="lazy" alt="Print de mensagem: Foi muito bom ouvir a apresentação de todos e perceber o quanto necessitamos de partilhar. Gosto de ter sessões assim com pessoas, ouvir os outros e aprender contigo. Como estou sempre do outro lado, senti que estava no lugar certo."></button><p class="print__leg">Membro da comunidade</p></li>
-        <li class="print" style="--r:-2deg"><button type="button" data-print="d31" data-legenda="Membro da comunidade"><img src="assets/img/depoimentos/d31-s.webp" width="520" height="336" loading="lazy" alt="Print de mensagem: gostei bastante, ultrapassou as minhas expectativas e esta primeira sessão deu-me mais clareza sobre o que a comunidade realmente é e sobretudo sobre alguns conceitos novos, principalmente o propósito."></button><p class="print__leg">Membro da comunidade</p></li>
-        <li class="print" style="--r:1.5deg;--y:24px"><button type="button" data-print="d15" data-legenda="Membro da comunidade"><img src="assets/img/depoimentos/d15-s.webp" width="520" height="289" loading="lazy" alt="Print de mensagem: Olá Rita eu adorei a aula de ontem. Principalmente a oração no final, acho incrível."></button><p class="print__leg">Membro da comunidade</p></li>
-      </ul>
-    </div>
+  </div>
 
-    <div class="bloco">
-      <div class="bloco__cab"><h3 class="bloco__titulo rv">Decisões e mudanças</h3></div>
-      <ul class="leque">
-        <li class="print print--a rv"><button type="button" data-print="d17" data-legenda="Membro da comunidade"><img src="assets/img/depoimentos/d17-s.webp" width="520" height="611" loading="lazy" alt="Print de mensagem: Decisões tomadas! Tenho certeza que vai ser a melhor decisão! Obrigada por me encorajar, sem a sua ajuda não teria conseguido! Essa era uma decisão que eu adiei a um ano atrás!"></button><p class="print__leg">Membro da comunidade</p></li>
-        <li class="print print--b rv"><button type="button" data-print="d28" data-legenda="Mentorada"><img src="assets/img/depoimentos/d28-s.webp" width="520" height="641" loading="lazy" alt="Print de mensagem: Rita, passando para te agradecer de coração pela mentoria! Fez muita diferença para mim e me ajudou a enxergar muitas coisas de uma forma diferente, voltar a me priorizar e ter mais clareza nas minhas escolhas."></button><p class="print__leg">Mentorada</p></li>
-        <li class="print print--c rv"><button type="button" data-print="d33" data-legenda="Cliente da Rita"><img src="assets/img/depoimentos/d33-s.webp" width="520" height="143" loading="lazy" alt="Print de mensagem: Nem 1 hora tem o canal e já somos quase 100 pessoas. Resposta da Rita: Estás a ver, eu disse te."></button><p class="print__leg">Cliente da Rita</p></li>
+  <div class="cf" tabindex="0" aria-roledescription="carrossel" aria-label="Prints de mensagens de membros e clientes. Usa as setas do teclado para navegar.">
+    <div class="wrap cf__grupos" role="group" aria-label="Grupos de mensagens">
+      <button type="button" class="cf__g rv" data-g="a" aria-pressed="true"><span class="cf__gt">Depois do primeiro encontro</span><small>6</small></button>
+      <button type="button" class="cf__g rv" data-g="b" aria-pressed="false"><span class="cf__gt">Decisões e mudanças</span><small>3</small></button>
+      <button type="button" class="cf__g rv" data-g="c" aria-pressed="false"><span class="cf__gt">Resultados de clientes da Rita</span><small>2</small></button>
+    </div>
+    <div class="cf__amb" aria-hidden="true"></div>
+    <div class="cf__palco">
+      <ul class="cf__lista">
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d14" data-legenda="Empreendedora digital"><img class="cf__fundo" src="assets/img/depoimentos/d14-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d14-s.webp" width="520" height="863" loading="lazy" alt="Print de mensagem: O que eu mais gostei é mesmo a questão da sessão ao vivo e poder crescer também como pessoa. E trazeres a parte espiritual. Como empreendedora digital, amei a simplicidade das coisas."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d11" data-legenda="Membro da comunidade"><img class="cf__fundo" src="assets/img/depoimentos/d11-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d11-s.webp" width="520" height="273" loading="lazy" alt="Print de mensagem: Olá, Rita! Bom dia! Amei a aula de ontem, achei o ambiente super acolhedor e agradável, gostei da forma como cada um realmente busca uma melhoria ali."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d16" data-legenda="Membro da comunidade, sobre a primeira aula"><img class="cf__fundo" src="assets/img/depoimentos/d16-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d16-s.webp" width="520" height="404" loading="lazy" alt="Print de mensagem: eu gostei muito, já teve um efeito em mim hoje. Já me levantei, tomei um pequeno almoço mais calmo, no meio do meu caos. Fui dar uma caminhada com os meninos."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d13" data-legenda="Membro da comunidade"><img class="cf__fundo" src="assets/img/depoimentos/d13-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d13-s.webp" width="520" height="800" loading="lazy" alt="Print de mensagem: Foi muito bom ouvir a apresentação de todos e perceber o quanto necessitamos de partilhar. Gosto de ter sessões assim com pessoas, ouvir os outros e aprender contigo. Como estou sempre do outro lado, senti que estava no lugar certo."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d31" data-legenda="Membro da comunidade"><img class="cf__fundo" src="assets/img/depoimentos/d31-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d31-s.webp" width="520" height="336" loading="lazy" alt="Print de mensagem: gostei bastante, ultrapassou as minhas expectativas e esta primeira sessão deu-me mais clareza sobre o que a comunidade realmente é e sobretudo sobre alguns conceitos novos, principalmente o propósito."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="a"><button type="button" class="cf__hit" data-id="d15" data-legenda="Membro da comunidade"><img class="cf__fundo" src="assets/img/depoimentos/d15-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d15-s.webp" width="520" height="289" loading="lazy" alt="Print de mensagem: Olá Rita eu adorei a aula de ontem. Principalmente a oração no final, acho incrível."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="b"><button type="button" class="cf__hit" data-id="d17" data-legenda="Membro da comunidade"><img class="cf__fundo" src="assets/img/depoimentos/d17-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d17-s.webp" width="520" height="611" loading="lazy" alt="Print de mensagem: Decisões tomadas! Tenho certeza que vai ser a melhor decisão! Obrigada por me encorajar, sem a sua ajuda não teria conseguido! Essa era uma decisão que eu adiei a um ano atrás!"><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="b"><button type="button" class="cf__hit" data-id="d28" data-legenda="Mentorada"><img class="cf__fundo" src="assets/img/depoimentos/d28-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d28-s.webp" width="520" height="641" loading="lazy" alt="Print de mensagem: Rita, passando para te agradecer de coração pela mentoria! Fez muita diferença para mim e me ajudou a enxergar muitas coisas de uma forma diferente, voltar a me priorizar e ter mais clareza nas minhas escolhas."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="b"><button type="button" class="cf__hit" data-id="d33" data-legenda="Cliente da Rita"><img class="cf__fundo" src="assets/img/depoimentos/d33-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d33-s.webp" width="520" height="143" loading="lazy" alt="Print de mensagem: Nem 1 hora tem o canal e já somos quase 100 pessoas. Resposta da Rita: Estás a ver, eu disse te."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="c"><button type="button" class="cf__hit" data-id="d02" data-legenda="Cliente da Rita"><img class="cf__fundo" src="assets/img/depoimentos/d02-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d02-s.webp" width="520" height="310" loading="lazy" alt="Print de mensagem: tinha 230 seguidores em abril quando começamos a trabalhar juntos. 0 leads de instagram. Neste momento tenho 2629 e já faturei, que consiga contar, + de 25.000€ do instagram."><span class="cf__sombra"></span></button></li>
+        <li class="cf__card" data-g="c"><button type="button" class="cf__hit" data-id="d32" data-legenda="Cliente da Rita"><img class="cf__fundo" src="assets/img/depoimentos/d32-s.webp" alt="" aria-hidden="true" loading="lazy"><img class="cf__img" src="assets/img/depoimentos/d32-s.webp" width="520" height="360" loading="lazy" alt="Print de mensagem: Queria te agradecer a ajuda que deste nosso arranque das redes. No total já contamos no global com 10k e quando arrancamos nem chegávamos aos 400."><span class="cf__sombra"></span></button></li>
       </ul>
+      <div class="cf__chao" aria-hidden="true"></div>
+    </div>
+    <div class="wrap cf__rodape">
+      <p class="cf__legenda" aria-live="polite"><b>01</b><span>Empreendedora digital</span></p>
+      <div class="cf__notas">
+        <p class="cf__nota" data-g="c"><span class="ac">vieram da mentoria em grupo ou do trabalho de marketing da Rita? A legenda muda conforme a resposta</span> <em>Resultados individuais. Cada percurso depende da entrega de cada pessoa.</em></p>
+      </div>
+      <div class="cf__ui">
+        <button type="button" class="cf__btn cf__btn--p" aria-label="Mensagem anterior"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
+        <div class="cf__meta"><span class="cf__conta"><b>01</b> / 11</span><span class="cf__barra"><i></i></span></div>
+        <button type="button" class="cf__btn cf__btn--n" aria-label="Mensagem seguinte"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
+      </div>
     </div>
   </div>
 
@@ -356,12 +379,12 @@
   </ul>
   <div class="fitas fitas--depo" aria-hidden="true">
     <div class="fita fita--tras"><div class="fita__trilho">
-      <span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i>
-      <span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i>
+      <div class="fita__grupo"><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i></div>
+      <div class="fita__grupo"><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i><span>Juntos vamos longe</span><i></i><span>Assisti a 99% da excelente aula. Obrigado</span><i></i></div>
     </div></div>
     <div class="fita fita--frente"><div class="fita__trilho">
-      <span>“obrigada amiga, foi muito boa a mentoria / estou-me a sentir cada vez melhor”</span><i></i><span>“Eu soube logo que tinha de fazer a [palavra ocultada no print] contigo e não me enganei”</span><i></i><span>“Assisti a 99% da excelente aula. Obrigado”</span><i></i><span>“Juntos vamos longe”</span><i></i>
-      <span>“obrigada amiga, foi muito boa a mentoria / estou-me a sentir cada vez melhor”</span><i></i><span>“Eu soube logo que tinha de fazer a [palavra ocultada no print] contigo e não me enganei”</span><i></i><span>“Assisti a 99% da excelente aula. Obrigado”</span><i></i><span>“Juntos vamos longe”</span><i></i>
+      <div class="fita__grupo"><span>“obrigada amiga, foi muito boa a mentoria / estou-me a sentir cada vez melhor”</span><i></i><span>“Eu soube logo que tinha de fazer a [palavra ocultada no print] contigo e não me enganei”</span><i></i><span>“Assisti a 99% da excelente aula. Obrigado”</span><i></i><span>“Juntos vamos longe”</span><i></i></div>
+      <div class="fita__grupo"><span>“obrigada amiga, foi muito boa a mentoria / estou-me a sentir cada vez melhor”</span><i></i><span>“Eu soube logo que tinha de fazer a [palavra ocultada no print] contigo e não me enganei”</span><i></i><span>“Assisti a 99% da excelente aula. Obrigado”</span><i></i><span>“Juntos vamos longe”</span><i></i></div>
     </div></div>
   </div>
 
@@ -371,24 +394,23 @@
 </section>
 
 <!-- 8. PARA QUEM E -->
-<section class="sec escuro-2 paraquem" aria-labelledby="t-para">
-  <div class="wrap paraquem__grade">
-    <div class="paraquem__cab">
-      <h2 id="t-para" class="titulo rv">Esta mentoria é <em>para ti se...</em></h2>
-    </div>
-    <div>
-      <ul class="lista-caixa">
-        <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p>Tens um negócio digital, ou queres levar o teu conhecimento para o digital.</p></li>
-        <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p>Sabes o que fazes, mas travas na hora de gravar e de aparecer.</p></li>
-        <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p>Queres posicionar-te e ser reconhecido como autoridade no teu nicho.</p></li>
-        <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p>Gostas de pôr a mão na massa e de entrar em ação.</p></li>
-        <li class="rv"><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p>Queres mesmo mudar e tens disciplina para fazer acontecer.</p></li>
-      </ul>
-      <div class="naoe rv">
-        <h3>Não é para ti se...</h3>
-        <ul class="lista-caixa lista-caixa--nao">
-          <li><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-x"/></svg></span><p>Procuras uma fórmula pronta para copiar, sem pores nada de ti.</p></li>
-          <li><span class="ico ico--caixa"><svg aria-hidden="true"><use href="#i-x"/></svg></span><p>Não tens disponibilidade para estar nos encontros e aplicar o que aprendes.</p></li>
+<section class="sec escuro-2 paraquem anda" aria-labelledby="t-para">
+  <div class="wrap">
+    <div class="agenda">
+      <svg class="agenda__onda" viewBox="0 0 132 96" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="2" y="38" width="8" height="20" rx="4"/><rect x="17" y="26" width="8" height="44" rx="4"/><rect x="32" y="12" width="8" height="72" rx="4"/><rect x="47" y="30" width="8" height="36" rx="4"/><rect x="62" y="2" width="8" height="92" rx="4"/><rect x="77" y="20" width="8" height="56" rx="4"/><rect x="92" y="8" width="8" height="80" rx="4"/><rect x="107" y="28" width="8" height="40" rx="4"/><rect x="122" y="40" width="8" height="16" rx="4"/></g></svg>
+      <h2 id="t-para" class="titulo agenda__titulo rv">Esta mentoria é <em>para ti se...</em></h2>
+      <ol class="passos passos--escuro">
+        <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-check"/></svg></span><b>01</b></span><h3>Tens um negócio digital,</h3><p>ou queres levar o teu conhecimento para o digital.</p></li>
+        <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-check"/></svg></span><b>02</b></span><h3>Sabes o que fazes,</h3><p>mas travas na hora de gravar e de aparecer.</p></li>
+        <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-check"/></svg></span><b>03</b></span><h3>Queres posicionar-te</h3><p>e ser reconhecido como autoridade no teu nicho.</p></li>
+        <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-check"/></svg></span><b>04</b></span><h3>Gostas de pôr a mão na massa</h3><p>e de entrar em ação.</p></li>
+        <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-check"/></svg></span><b>05</b></span><h3>Queres mesmo mudar</h3><p>e tens disciplina para fazer acontecer.</p></li>
+      </ol>
+      <div class="naoe">
+        <h3 class="naoe__titulo rv">Não é para ti se...</h3>
+        <ul class="passos passos--nao">
+          <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-x"/></svg></span></span><h4>Procuras uma fórmula pronta para copiar,</h4><p>sem pores nada de ti.</p></li>
+          <li class="rv"><span class="passos__n" aria-hidden="true"><span class="passos__ic"><svg><use href="#i-x"/></svg></span></span><h4>Não tens disponibilidade</h4><p>para estar nos encontros e aplicar o que aprendes.</p></li>
         </ul>
       </div>
     </div>
@@ -399,8 +421,7 @@
 <section class="sec fundo rita anda" id="rita" aria-labelledby="t-rita">
   <div class="wrap rita__grade">
     <div class="rita__texto">
-      <h2 id="t-rita" class="titulo titulo--rita rv">Quem te acompanha</h2>
-      <p class="rita__nome rv"><span>Rita Miguel</span><span>Ferreira</span></p>
+      <h2 id="t-rita" class="rita__nome rv"><span class="rita__quem">Quem te acompanha</span> <span class="rita__n1">Rita Miguel</span> <span class="rita__n2">Ferreira</span></h2>
       <dl class="credenciais">
         <div class="rv"><dt><span data-pre="+" data-count="12">+12</span></dt><dd>Mais de 12 anos no mercado.</dd></div>
         <div class="rv"><dt><span data-count="7">7</span></dt><dd>7 anos em marketing.</dd></div>
@@ -431,20 +452,12 @@
       </div>
     </div>
   </div>
-
-  <div class="wrap resultados">
-    <h3 class="bloco__titulo rv">Resultados de clientes da Rita <span class="ac">vieram da mentoria em grupo ou do trabalho de marketing da Rita? A legenda muda conforme a resposta</span></h3>
-    <ul class="par-prints">
-      <li class="print print--d moldura rv"><span class="canto canto--te"></span><span class="canto canto--bd"></span><button type="button" data-print="d02" data-legenda="Cliente da Rita"><img src="assets/img/depoimentos/d02-s.webp" width="520" height="310" loading="lazy" alt="Print de mensagem: tinha 230 seguidores em abril quando começamos a trabalhar juntos. 0 leads de instagram. Neste momento tenho 2629 e já faturei, que consiga contar, + de 25.000€ do instagram."></button><p class="print__leg">Cliente da Rita</p></li>
-      <li class="print print--e moldura rv"><span class="canto canto--te"></span><span class="canto canto--bd"></span><button type="button" data-print="d32" data-legenda="Cliente da Rita"><img src="assets/img/depoimentos/d32-s.webp" width="520" height="360" loading="lazy" alt="Print de mensagem: Queria te agradecer a ajuda que deste nosso arranque das redes. No total já contamos no global com 10k e quando arrancamos nem chegávamos aos 400."></button><p class="print__leg">Cliente da Rita</p></li>
-    </ul>
-    <p class="nota rv"><em>Resultados individuais. Cada percurso depende da entrega de cada pessoa.</em></p>
-  </div>
 </section>
 
 <!-- 10. OFERTA -->
 <section class="sec oferta anda" id="planos" aria-labelledby="t-planos">
   <svg class="oferta__chanfro" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,63.5 220.1,63.5 261.8,0.5 738.2,0.5 779.9,63.5 1000,63.5" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="oferta__foto" aria-hidden="true"><img src="assets/img/palco-microfone.webp" width="1400" height="1099" alt="" loading="lazy" decoding="async"></div>
   <div class="oferta__luz" aria-hidden="true"></div>
   <div class="wrap">
     <div class="cabeca-centro">
@@ -490,6 +503,17 @@
   <div class="wrap faq__grade">
     <div class="faq__cab">
       <h2 id="t-faq" class="titulo rv">Perguntas <em>frequentes</em></h2>
+      <aside class="contacto rv" aria-labelledby="t-contacto">
+        <span class="contacto__luz" aria-hidden="true"></span>
+        <div class="contacto__topo">
+          <span class="contacto__foto"><img src="assets/img/rita-retrato.webp" width="620" height="781" loading="lazy" alt="Rita Miguel Ferreira"></span>
+          <p class="contacto__quem"><b>Rita Miguel Ferreira</b><span><i class="led" aria-hidden="true"></i>WhatsApp</span></p>
+        </div>
+        <h3 id="t-contacto" class="contacto__titulo">Tens dúvidas antes de entrar?</h3>
+        <p class="contacto__txt">Diretamente com a Rita, no WhatsApp.</p>
+        <a class="btn btn--brilho btn--largo" href="#" data-pendente="Link/número do WhatsApp da Rita"><svg class="btn__ico" aria-hidden="true"><use href="#i-whats"/></svg>Falar com a Rita no WhatsApp</a>
+        <span class="ac">link/número do WhatsApp</span>
+      </aside>
     </div>
     <div class="faq__lista rv">
       <details>
@@ -555,17 +579,30 @@
   <div class="wrap rodape__grade">
     <div class="rodape__marca">
       <img src="assets/img/inner-aura-branco.webp" width="640" height="559" loading="lazy" alt="Logótipo Inner Aura">
+      <p>Rita Miguel Ferreira · Mentoria em Grupo · Método MVP. Mentalidade, Posicionamento, Vendas.</p>
       <span class="ac">relação do logo Inner Aura com a oferta</span>
     </div>
-    <div class="rodape__txt">
-      <p class="rodape__nome">Rita Miguel Ferreira · Mentoria em Grupo · Método MVP</p>
-      <p><a href="https://www.instagram.com/ritamiguelferreira/" target="_blank" rel="noopener">Instagram: @ritamiguelferreira</a> <span class="ac">é esta a conta a mostrar? A antiga foi perdida</span></p>
-      <p><a href="#" data-pendente="Política de Privacidade">Política de Privacidade</a> · <a href="#" data-pendente="Termos">Termos</a> <span class="ac">a Rita já tem estes textos?</span></p>
-      <p class="rodape__aviso"><em>Os depoimentos são mensagens reais de membros e clientes, publicadas com autorização. Os resultados variam e dependem da entrega de cada pessoa.</em></p>
-      <p class="rodape__copy">© 2026 Rita Miguel Ferreira</p>
+    <div class="rodape__col">
+      <h2 class="rodape__h">Contacto</h2>
+      <ul>
+        <li><svg aria-hidden="true"><use href="#i-insta"/></svg><span>Instagram: <a href="https://www.instagram.com/ritamiguelferreira/" target="_blank" rel="noopener">@ritamiguelferreira</a> <span class="ac">é esta a conta a mostrar? A antiga foi perdida</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-whats"/></svg><span>WhatsApp: <a href="#" data-pendente="Link/número do WhatsApp da Rita">Falar com a Rita</a> <span class="ac">link/número</span></span></li>
+      </ul>
+    </div>
+    <div class="rodape__col">
+      <ul class="rodape__legal">
+        <li><a href="#" data-pendente="Política de Privacidade">Política de Privacidade</a></li>
+        <li><a href="#" data-pendente="Termos">Termos</a></li>
+        <li><a href="#" data-pendente="Política de Cookies">Cookies</a></li>
+      </ul>
+      <span class="ac">a Rita já tem estes textos?</span>
     </div>
   </div>
-  <div class="rodape__gigante" aria-hidden="true"><span>Rita Miguel Ferreira</span><div class="rodape__recorte"></div></div>
+  <div class="rodape__gigante" aria-hidden="true"><span>Rita Miguel Ferreira</span><i class="rodape__fio"></i></div>
+  <div class="wrap rodape__base">
+    <p><em>Os depoimentos são mensagens reais de membros e clientes, publicadas com autorização. Os resultados variam e dependem da entrega de cada pessoa.</em></p>
+    <p>© 2026 Rita Miguel Ferreira</p>
+  </div>
 </footer>
 
 <dialog class="caixa" id="caixa" aria-label="Mensagem original">
@@ -583,6 +620,6 @@
   <button type="button" id="previa-btn">Ocultar marcas</button>
 </aside>
 
-<script src="assets/main.js?v=20261207b" defer></script>
+<script src="assets/main.js?v=20261208v3" defer></script>
 </body>
 </html>
