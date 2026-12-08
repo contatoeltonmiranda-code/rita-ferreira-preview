@@ -364,4 +364,38 @@
     else vis = true;
     requestAnimationFrame(tick);
   })($(".cf"));
+
+  /* ---------- [98] leque de capas: abaixo de 1024px vira carrossel (toque nativo + arrasto com rato + barra) */
+  (function (lista) {
+    if (!lista) return;
+    var barra = $(".leque__barra i");
+    function prog() {
+      if (!barra) return;
+      var max = lista.scrollWidth - lista.clientWidth;
+      var vis = lista.clientWidth / lista.scrollWidth;
+      var p = max > 0 ? vis + (1 - vis) * (lista.scrollLeft / max) : 1;
+      barra.style.setProperty("--p", p.toFixed(3));
+    }
+    lista.addEventListener("scroll", prog, { passive: true });
+    window.addEventListener("resize", prog);
+    prog();
+    var x0 = 0, s0 = 0, ativo = false;
+    lista.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse" || lista.scrollWidth <= lista.clientWidth) return;
+      ativo = true; x0 = e.clientX; s0 = lista.scrollLeft;
+      lista.classList.add("is-arrasto");
+      lista.setPointerCapture(e.pointerId);
+    });
+    lista.addEventListener("pointermove", function (e) { if (ativo) lista.scrollLeft = s0 - (e.clientX - x0); });
+    function solta() {
+      if (!ativo) return;
+      ativo = false;
+      var l = lista.scrollLeft;
+      lista.classList.remove("is-arrasto");
+      lista.scrollLeft = l;
+    }
+    lista.addEventListener("pointerup", solta);
+    lista.addEventListener("pointercancel", solta);
+    lista.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })($(".leque__lista"));
 })();

@@ -805,8 +805,6 @@ body.modo-cliente .previa { display: none; }
 .cf.is-ready .cf__card.is-active .cf__hit { box-shadow: 0 50px 100px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 65, 85, 0.65), 0 30px 90px -30px rgba(226, 22, 42, 0.5); }
 .cf.is-ready .cf__card.is-active .cf__img { animation: ken 5.2s ease-out both; }
 @keyframes ken { from { transform: scale(1.05); } to { transform: scale(1); } }
-.cf__chao { display: none; position: absolute; left: 50%; bottom: calc(var(--cf-h, 640px) - var(--cf-w, 400px) * 1.25 - 2px); width: min(1000px, 94vw); height: 1px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(255, 65, 85, 0.5), rgba(245, 244, 242, 0.3), transparent); }
-.cf.is-ready .cf__chao { display: block; }
 .cf__rodape { text-align: center; }
 .cf__legenda { display: none; min-height: 3em; font-size: 16.5px; line-height: 1.5; color: var(--branco); }
 .cf__legenda b { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.18em; color: var(--vermelho-luz); font-variant-numeric: tabular-nums; }
@@ -949,4 +947,113 @@ body.modo-cliente .previa { display: none; }
 @media (max-width: 767px) {
   .oferta__foto { width: 180%; transform: translate(-40%, -50%); top: 34%; }
   .decl__txt { font-size: clamp(26px, 7.4vw, 32px); }
+}
+
+/* ========== v4 (08/12): ajustes 98-103 ========== */
+
+/* [98] o que podes descobrir: leque 3D de capas com reflexo (sandro .programa__capas, aqui ao vivo em CSS) */
+.muda { overflow: clip; }
+.leque { --w: clamp(186px, 17vw, 250px); position: relative; margin: clamp(52px, 5.4vw, 80px) auto 0; width: min(1320px, 100%); }
+html.js .leque.rv { transform: translateY(40px) scale(0.96); }
+html.js .leque.rv.is-in { transform: none; }
+.leque::before { content: ""; position: absolute; left: 50%; top: 4%; width: 74%; height: 70%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(226, 22, 42, 0.16), rgba(226, 22, 42, 0.04) 60%, transparent); pointer-events: none; z-index: 0; }
+.leque__lista { position: relative; z-index: 1; height: calc(var(--w) * 1.25 * 1.34 + 14px); perspective: 1500px; perspective-origin: 50% 30%; }
+.capa { position: absolute; left: 50%; top: 0; width: var(--w); margin-left: calc(var(--w) / -2); aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; background: #111113;
+  transform: translateX(calc(var(--k) * var(--w))) translateZ(var(--z)) rotateY(var(--r));
+  transition: transform 0.8s var(--ease), box-shadow 0.5s var(--ease);
+  box-shadow: 0 44px 70px -34px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(245, 244, 242, 0.1);
+  -webkit-box-reflect: below 14px linear-gradient(transparent 66%, rgba(255, 255, 255, 0.17)); }
+.capa:nth-child(1), .capa:nth-child(6) { z-index: 1; }
+.capa:nth-child(2), .capa:nth-child(5) { z-index: 2; }
+.capa:nth-child(3), .capa:nth-child(4) { z-index: 3; }
+.capa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+.capa::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(8, 8, 9, 0) 34%, rgba(8, 8, 9, 0.62) 58%, rgba(8, 8, 9, 0.95) 100%); pointer-events: none; }
+.capa__txt { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 clamp(16px, 1.4vw, 24px) clamp(20px, 1.8vw, 28px); text-align: center; }
+.capa__n { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.22em; line-height: 1; color: var(--vermelho-luz); font-variant-numeric: tabular-nums; }
+.capa__n::after { content: ""; display: block; width: 22px; height: 1.5px; margin: 10px auto 11px; border-radius: 2px; background: var(--vermelho); }
+.capa h3 { font-family: var(--display); font-weight: 700; font-stretch: 108%; letter-spacing: -0.01em; font-size: clamp(15px, 1.22vw, 18.5px); line-height: 1.24; color: var(--branco); text-wrap: balance; }
+@media (hover: hover) and (min-width: 1024px) {
+  .capa:hover { z-index: 6; transform: translateX(calc(var(--k) * var(--w))) translateY(-12px) translateZ(calc(var(--z) + 70px)) rotateY(calc(var(--r) * 0.3));
+    box-shadow: 0 54px 90px -34px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 65, 85, 0.55), 0 30px 80px -30px rgba(226, 22, 42, 0.45); }
+  .capa:hover img { transform: scale(1.04); }
+}
+.leque__barra { display: none; }
+@media (max-width: 1023px) {
+  .leque::before { top: 0; height: 80%; width: 100%; }
+  .leque__lista { height: auto; perspective: none; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 24px; padding: 6px 24px 10px; scrollbar-width: none; overscroll-behavior-x: contain; cursor: grab; }
+  .leque__lista::-webkit-scrollbar { display: none; }
+  .leque__lista.is-arrasto { cursor: grabbing; scroll-snap-type: none; }
+  .capa, .capa:nth-child(n) { position: relative; left: auto; z-index: auto; flex: none; width: min(74vw, 320px); margin: 0; transform: none; scroll-snap-align: center; -webkit-box-reflect: none; }
+  .capa:first-child { scroll-snap-align: start; }
+  .capa:last-child { scroll-snap-align: end; }
+  .capa img { -webkit-user-drag: none; user-select: none; }
+  .capa h3 { font-size: clamp(17px, 4.6vw, 19px); }
+  .leque__barra { display: block; position: relative; width: 140px; height: 2px; margin: 22px auto 0; border-radius: 2px; background: rgba(255, 255, 255, 0.14); overflow: hidden; }
+  .leque__barra i { position: absolute; inset: 0; background: linear-gradient(90deg, var(--vermelho-esc), var(--vermelho-luz)); transform-origin: left center; transform: scaleX(var(--p, 0.17)); transition: transform 0.2s linear; }
+}
+
+/* [100] planos: fundo de palco (palestra) P&B, sutil, concentrado no centro */
+.oferta__foto { left: 50%; top: 50%; width: min(1500px, 125%); transform: translate(-50%, -50%); opacity: 0.2; mix-blend-mode: screen; filter: grayscale(1) contrast(1.06);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.7) 40%, rgba(0, 0, 0, 0.25) 70%, transparent 100%);
+          mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.7) 40%, rgba(0, 0, 0, 0.25) 70%, transparent 100%); }
+
+/* [101] faixa do hero: icone vermelho antes de cada item, numeros na mesma fonte da frase */
+.selos li { gap: 12px; }
+.selos__ico { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; color: var(--vermelho-luz); background: radial-gradient(circle at 35% 30%, rgba(255, 65, 85, 0.26), rgba(226, 22, 42, 0.1) 70%); border: 1px solid rgba(255, 65, 85, 0.42); box-shadow: 0 0 20px -6px rgba(226, 22, 42, 0.75); }
+.selos__ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* [102] cartao "Nao e falta de capacidade": sem a borda meio transparente */
+.decl__card { border: 0; box-shadow: 0 60px 110px -50px rgba(10, 10, 11, 0.65); }
+
+/* [103] metodo: grade de pontos a derivar devagar + ondas finas a sair do nucleo */
+.metodo__fundo { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.metodo__pontos { position: absolute; inset: -32px; background-image: radial-gradient(circle, rgba(245, 244, 242, 0.15) 1px, transparent 1.6px); background-size: 30px 30px; animation: pontos 70s linear infinite;
+  -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.5) 50%, transparent 88%);
+          mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, #000 0%, rgba(0, 0, 0, 0.5) 50%, transparent 88%); }
+@keyframes pontos { to { transform: translate3d(30px, 30px, 0); } }
+.nucleo__ondas { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
+.nucleo__ondas i { position: absolute; left: 0; top: 0; width: calc(var(--nw) * 0.9); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255, 65, 85, 0.26); transform: translate(-50%, -50%); opacity: 0; animation: onda 10s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+.nucleo__ondas i:nth-child(2) { animation-delay: -3.33s; }
+.nucleo__ondas i:nth-child(3) { animation-delay: -6.66s; }
+@keyframes onda { 0% { width: calc(var(--nw) * 0.9); opacity: 0; } 12% { opacity: 0.7; } 100% { width: calc(var(--nw) * 3.6); opacity: 0; } }
+
+@media (max-width: 767px) {
+  .oferta__foto { width: 240%; top: 30%; transform: translate(-50%, -50%); }
+  .selos__ico { width: 32px; height: 32px; }
+  .selos__ico svg { width: 16px; height: 16px; }
+  .decl__card { box-shadow: 0 40px 80px -40px rgba(10, 10, 11, 0.6); }
+  .metodo__pontos { background-size: 24px 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .metodo__pontos, .nucleo__ondas i { animation: none !important; }
+  .nucleo__ondas i { opacity: 0.35; }
+  .nucleo__ondas i:nth-child(2) { width: calc(var(--nw) * 1.7); opacity: 0.2; }
+  .nucleo__ondas i:nth-child(3) { width: calc(var(--nw) * 2.5); opacity: 0.1; }
+  html.js .leque.rv { transform: none; }
+  .capa, .capa img { transition: none; }
+}
+
+/* v4 r2: faixa numa linha com os icones; fundo dos planos um pouco mais presente; pontos do metodo */
+.hero__corpo > .selos { max-width: 840px; }
+.selos li { gap: 10px; padding: 0 16px; }
+.selos__ico { width: 32px; height: 32px; }
+.selos__ico svg { width: 16px; height: 16px; }
+.oferta__foto { opacity: 0.36; filter: grayscale(1) brightness(1.45) contrast(1.1); }
+.metodo__pontos { background-image: radial-gradient(circle, rgba(245, 244, 242, 0.2) 1px, transparent 1.6px); }
+@media (max-width: 767px) {
+  .selos li, .selos li:nth-child(n) { padding: 0; }
+}
+
+/* v4 r3: leque mais encostado (sandro: capas empilhadas); texto afastado da parte tapada pela capa vizinha; reflexo mais discreto */
+.capa { -webkit-box-reflect: below 14px linear-gradient(transparent 72%, rgba(255, 255, 255, 0.12)); }
+.leque__lista { height: calc(var(--w) * 1.25 * 1.24 + 14px); }
+@media (min-width: 1024px) {
+  .capa:nth-child(1) .capa__txt { padding-right: 26%; }
+  .capa:nth-child(6) .capa__txt { padding-left: 26%; }
+  .capa:nth-child(2) .capa__txt { padding-right: 13%; }
+  .capa:nth-child(5) .capa__txt { padding-left: 13%; }
+  .capa:hover .capa__txt { padding-inline: clamp(16px, 1.4vw, 24px); }
+}
+@media (max-width: 767px) {
+  .selos { grid-template-columns: 1fr; gap: 10px; }
 }
